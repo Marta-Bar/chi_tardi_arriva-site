@@ -389,19 +389,6 @@
     "content_hash": "ee45e1ecc6d1a02bdd17735ab8dda65e",
     "date_parsed": "2027-04-29"
   },
-  "e3c04d8ecb10df6bf655028f46da918d": {
-    "source_id": "costa_agenda",
-    "title": "Presentazione di Come se ne esce",
-    "speaker_name": "Francesco Costa",
-    "date": "2026-11-28 18:00",
-    "city": "Sassuolo (mo)",
-    "venue": "Crogiolo Marazzi, Via Leonardo Da Vinci, 41049 Sassuolo MO, Italia",
-    "url": "https://www.francescocosta.net/agenda/2bab93846d94e4937f935de99d89bcb6/",
-    "extra": {},
-    "id": "e3c04d8ecb10df6bf655028f46da918d",
-    "content_hash": "7ffb521237acc7ccf835329ec2f1b79e",
-    "date_parsed": "2026-11-28"
-  },
   "cba96c7065c295a30898d0ca73f401af": {
     "source_id": "costa_agenda",
     "title": "Il mondo dopo Trump (con Francesco Costa e Cecilia Sala)",
