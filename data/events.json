@@ -184,14 +184,14 @@
     "source_id": "politeama_genovese",
     "title": "Virginia Raffaele",
     "speaker_name": "Virginia Raffaele",
-    "date": "2028-03-02 21:00",
+    "date": "2027-11-09",
     "city": "Genova",
     "venue": "Politeama Genovese",
     "url": "https://www.politeamagenovese.it/2026/07/01/virginia-raffaele/",
     "extra": {},
     "id": "751b3ec38dd99803a27a330178c61db0",
-    "content_hash": "e6bef37d62c0b2fbdc69be38e2b42d4e",
-    "date_parsed": "2028-03-02"
+    "content_hash": "4811509d522fbaefb1ebfdf0dd176757",
+    "date_parsed": "2027-11-09"
   },
   "5446cefcb150e74c5196bbe58c4e001c": {
     "source_id": "politeama_genovese",
@@ -290,19 +290,6 @@
     "content_hash": "1f85d5ade16a54ba38af717743cb887e",
     "date_parsed": "2027-02-15"
   },
-  "929420391a6f08e3b97e2b4ab21a07aa": {
-    "source_id": "politeama_genovese",
-    "title": "Stefano Rapone",
-    "speaker_name": "Stefano Rapone",
-    "date": "2026-11-30 21:00",
-    "city": "Genova",
-    "venue": "Politeama Genovese",
-    "url": "https://www.politeamagenovese.it/2026/06/06/stefano-rapone/",
-    "extra": {},
-    "id": "929420391a6f08e3b97e2b4ab21a07aa",
-    "content_hash": "8c664b034ecc3eda2cd8e7ee7f712bc3",
-    "date_parsed": "2026-11-30"
-  },
   "3ac12b78e27285a9f5a0c358ec829d42": {
     "source_id": "festival_comunicazione",
     "title": "New York, 11 settembre 2001: io c'ero",
@@ -367,14 +354,14 @@
     "source_id": "politeama_genovese",
     "title": "Angelo Duro",
     "speaker_name": "Angelo Duro",
-    "date": "2028-03-02 21:00",
+    "date": "2027-11-09",
     "city": "Genova",
     "venue": "Politeama Genovese",
     "url": "https://www.politeamagenovese.it/2026/09/07/angelo-duro/",
     "extra": {},
     "id": "63a091f7f86c1eaf776a713bea90c7fb",
-    "content_hash": "e614bd441b432782c41206df4c1c5f2c",
-    "date_parsed": "2028-03-02"
+    "content_hash": "4c5bfb7c5031a883b08fe66a6d9a5cb7",
+    "date_parsed": "2027-11-09"
   },
   "bb92b1618d3144cefedd5b78ef19d328": {
     "source_id": "politeama_genovese",
@@ -388,19 +375,6 @@
     "id": "bb92b1618d3144cefedd5b78ef19d328",
     "content_hash": "ee45e1ecc6d1a02bdd17735ab8dda65e",
     "date_parsed": "2027-04-29"
-  },
-  "843955d61f6cc9d0efbcc541d6856038": {
-    "source_id": "costa_agenda",
-    "title": "Ai confini della democrazia (incontro con Francesco Costa)",
-    "speaker_name": "Francesco Costa",
-    "date": "2026-11-30 21:00",
-    "city": "Torino",
-    "venue": "Hiroshima Mon Amour, Via Carlo Bossoli, 83, 10135 Torino TO, Italia",
-    "url": "https://www.francescocosta.net/agenda/d3a4fa6d75f033ac361b6f07a81bf548/",
-    "extra": {},
-    "id": "843955d61f6cc9d0efbcc541d6856038",
-    "content_hash": "9797607a03aaf56ec22c8e66900577f8",
-    "date_parsed": "2026-11-30"
   },
   "24b86cbba28861e38f2b08913797d5a9": {
     "source_id": "politeama_genovese",
