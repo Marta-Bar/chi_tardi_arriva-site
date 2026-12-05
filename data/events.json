@@ -115,19 +115,6 @@
     "content_hash": "c5d6cffd443607dee715962fae5d324b",
     "date_parsed": "2027-02-13"
   },
-  "f2f1c0d3afc715dc84b82aad73539db1": {
-    "source_id": "politeama_genovese",
-    "title": "Katia Follesa",
-    "speaker_name": "Katia Follesa",
-    "date": "2026-12-04 21:00",
-    "city": "Genova",
-    "venue": "Politeama Genovese",
-    "url": "https://www.politeamagenovese.it/2026/03/20/katia-follesa-2/",
-    "extra": {},
-    "id": "f2f1c0d3afc715dc84b82aad73539db1",
-    "content_hash": "4c36fbd0153cf867b35619b96460a17b",
-    "date_parsed": "2026-12-04"
-  },
   "46cdfe26fc043a001069a096280ea260": {
     "source_id": "politeama_genovese",
     "title": "Antonio Ornano",
@@ -388,19 +375,6 @@
     "id": "24b86cbba28861e38f2b08913797d5a9",
     "content_hash": "243b9432a49fe4254a1b754853ab91ae",
     "date_parsed": "2027-04-05"
-  },
-  "cfaeb36dbe92af6ab6222728a06c16fc": {
-    "source_id": "costa_agenda",
-    "title": "Presentazione di Come se esce (con Annalisa Cuzzocrea)",
-    "speaker_name": "Francesco Costa",
-    "date": "2026-12-04 21:00",
-    "city": "Peccioli (pi)",
-    "venue": "Galleria dei Giganti, Viale Camillo Benso Conte di Cavour, 3B, 56037 Peccioli PI, Italia",
-    "url": "https://www.francescocosta.net/agenda/b26e2170cd904772f98cf06278f98bc5/",
-    "extra": {},
-    "id": "cfaeb36dbe92af6ab6222728a06c16fc",
-    "content_hash": "8c3abe5fd99396c4fdf7750be8036a0b",
-    "date_parsed": "2026-12-04"
   },
   "e14e1bdb1138d67232c90b449c74b115": {
     "source_id": "costa_agenda",
