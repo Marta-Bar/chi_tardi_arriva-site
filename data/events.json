@@ -376,19 +376,6 @@
     "content_hash": "243b9432a49fe4254a1b754853ab91ae",
     "date_parsed": "2027-04-05"
   },
-  "e14e1bdb1138d67232c90b449c74b115": {
-    "source_id": "costa_agenda",
-    "title": "I giornali spiegati bene (con Francesco Costa e Luca Sofri)",
-    "speaker_name": "Francesco Costa",
-    "date": "2026-12-05 10:30",
-    "city": "Peccioli (pi)",
-    "venue": "Galleria dei Giganti, Viale Camillo Benso Conte di Cavour, 3B, 56037 Peccioli PI, Italia",
-    "url": "https://www.francescocosta.net/agenda/3facda37b522c5ceca1829faad8d55dd/",
-    "extra": {},
-    "id": "e14e1bdb1138d67232c90b449c74b115",
-    "content_hash": "185c5239c185285a2db2c062fa06748c",
-    "date_parsed": "2026-12-05"
-  },
   "7f497924b9cac431449905a0e46ee42f": {
     "source_id": "politeama_genovese",
     "title": "Antonio Albanese",
