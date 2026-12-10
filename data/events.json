@@ -401,5 +401,18 @@
     "id": "56ac2fd3c8a3ceb425073dd9627cd51a",
     "content_hash": "2a3f7c28e1f1123a8e7d4f5623c287fe",
     "date_parsed": "2027-02-06"
+  },
+  "86287064c6f4f13a275d1d0b59f33024": {
+    "source_id": "costa_agenda",
+    "title": "Presentazione di Come se ne esce",
+    "speaker_name": "Francesco Costa",
+    "date": "2026-12-21 18:00",
+    "city": "Catania",
+    "venue": "Monastero dei Benedettini, piazza Dante, Catania",
+    "url": "https://www.francescocosta.net/agenda/b8c00d567350a402c912fc9fbb3cff5b/",
+    "extra": {},
+    "id": "86287064c6f4f13a275d1d0b59f33024",
+    "content_hash": "8e8b7cda4bb4e4ad115edc2c58684b76",
+    "date_parsed": "2026-12-21"
   }
 }
