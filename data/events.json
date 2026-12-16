@@ -89,19 +89,6 @@
     "content_hash": "512606f1e58ad20a1821fcb4857bc27d",
     "date_parsed": null
   },
-  "91e10d80b76b3790f6aaecb88ceb30d8": {
-    "source_id": "politeama_genovese",
-    "title": "Alessandro Cattelan",
-    "speaker_name": "Alessandro Cattelan",
-    "date": "2026-12-15",
-    "city": "Genova",
-    "venue": "Politeama Genovese",
-    "url": "https://www.politeamagenovese.it/2026/07/27/alessandro-cattelan/",
-    "extra": {},
-    "id": "91e10d80b76b3790f6aaecb88ceb30d8",
-    "content_hash": "da67cfd1e12a627549f14d2f66c669d6",
-    "date_parsed": "2026-12-15"
-  },
   "07800e8b02eb0b8fe3ab478535a03df6": {
     "source_id": "politeama_genovese",
     "title": "Paolo Kessisoglu",
