@@ -396,7 +396,7 @@
     },
 
     async mounted() {
-      const v = '20261219130348';
+      const v = '20261220131023';
       const [eventsRaw, speakers, sources, strings] = await Promise.all([
         fetch(`data/events.json?v=${v}`).then(r => r.json()),
         fetch(`data/speakers.json?v=${v}`).then(r => r.json()),
