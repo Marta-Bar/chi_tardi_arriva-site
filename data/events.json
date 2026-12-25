@@ -388,5 +388,57 @@
     "id": "56ac2fd3c8a3ceb425073dd9627cd51a",
     "content_hash": "2a3f7c28e1f1123a8e7d4f5623c287fe",
     "date_parsed": "2027-02-06"
+  },
+  "9c78fb4e8aef6eebf6ec15d465c69749": {
+    "source_id": "costa_agenda",
+    "title": "Come se ne esce",
+    "speaker_name": "Francesco Costa",
+    "date": "2027-01-12 21:00",
+    "city": "Castronno (va)",
+    "venue": "Materia Spazio Libero, Via Confalonieri, 5, 21040 Castronno VA, Italia",
+    "url": "https://www.francescocosta.net/agenda/e7247e7b73ccc30a336bc44d8666adcb/",
+    "extra": {},
+    "id": "9c78fb4e8aef6eebf6ec15d465c69749",
+    "content_hash": "af54c51ddd0eb0bc755b3f1154825940",
+    "date_parsed": "2027-01-12"
+  },
+  "0b4e31afbde69bcb2bd82101f82d550b": {
+    "source_id": "costa_agenda",
+    "title": "Il mondo dopo Donald Trump",
+    "speaker_name": "Francesco Costa",
+    "date": "2027-01-14 20:30",
+    "city": "Trento",
+    "venue": "Teatro san Marco - Trento, Via S. Bernardino, 8, 38122 Trento TN, Italia",
+    "url": "https://www.francescocosta.net/agenda/94bfb7c88d80dd3d43533186d7572f9c/",
+    "extra": {},
+    "id": "0b4e31afbde69bcb2bd82101f82d550b",
+    "content_hash": "37037b3f7747922708ddf7671b6b7698",
+    "date_parsed": "2027-01-14"
+  },
+  "a514fd7fc7c2391a57f689d843dd657e": {
+    "source_id": "costa_agenda",
+    "title": "Premio Lotti 2026",
+    "speaker_name": "Francesco Costa",
+    "date": "2027-01-29 17:30",
+    "city": "Firenze",
+    "venue": "Dipartimento di Economia e Scienze per l'Impresa, Università di Firenze, Via delle Pandette, 9, 50127 Firenze FI, Italia",
+    "url": "https://www.francescocosta.net/agenda/2674665ca1047496b2da809b0e67f496/",
+    "extra": {},
+    "id": "a514fd7fc7c2391a57f689d843dd657e",
+    "content_hash": "16c3c9eb34faaca72dc816173fcc5b07",
+    "date_parsed": "2027-01-29"
+  },
+  "67e58e573779d71d7071b598dcd70f54": {
+    "source_id": "costa_agenda",
+    "title": "Come se ne esce",
+    "speaker_name": "Francesco Costa",
+    "date": "2027-02-15 20:30",
+    "city": "Villanuova sul clisi (bs)",
+    "venue": "Cinema Teatro Corallo, Viale XXIV Maggio, 4, 25089 Villanuova Sul Clisi BS, Italia",
+    "url": "https://www.francescocosta.net/agenda/0dfd4ce7ec07d028398fbe32023c5eec/",
+    "extra": {},
+    "id": "67e58e573779d71d7071b598dcd70f54",
+    "content_hash": "5aeaa9c44367867cfeb0971117a08c2b",
+    "date_parsed": "2027-02-15"
   }
 }
